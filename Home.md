@@ -1,1 +1,1 @@
-Welcome to the an-cdb wiki!
+Real wiki -> https://alteeve.ca/w/AN!CDB
