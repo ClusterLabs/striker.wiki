@@ -1,1 +1,1 @@
-Real wiki -> https://alteeve.ca/w/AN!CDB
+Real wiki -> https://www.alteeve.com/w/Build_an_m2_Anvil!
