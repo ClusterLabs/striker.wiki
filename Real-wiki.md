@@ -1,1 +1,1 @@
-https://alteeve.ca/w/AN!CDB
+https://www.alteeve.com/w/
